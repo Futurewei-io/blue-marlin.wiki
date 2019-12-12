@@ -10,5 +10,6 @@ https://t.co/P5170Ldi0A?amp=1
 
 10/30/2019-11/2/2019 - Presented on COSCON19 Shanghai
 
-
+12/11/2019 - Weekly working session on DL-based forecasting mode
+https://t.co/P5170Ldi0A?amp=1
  

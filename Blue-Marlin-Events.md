@@ -1,3 +1,14 @@
 10/8/2019 - Blue Marlin officially went to open source
 
+10/14/2019 - First working session to introduce Blue Marlin
+https://t.co/P5170Ldi0A?amp=1
+
+10/16/2019 - Second working session to introduce Blue Marlin
+https://t.co/P5170Ldi0A?amp=1
+
+10/22/2019-10/24/2019 - Presented on Apachecon19 Berlin
+
+10/30/2019-11/2/2019 - Presented on COSCON19 Shanghai
+
+
  

@@ -12,4 +12,6 @@ https://t.co/P5170Ldi0A?amp=1
 
 12/11/2019 - Weekly working session on DL-based forecasting mode
 https://t.co/P5170Ldi0A?amp=1
+
+12/30/2019 - We plan to submit our application for Apache incubation soon.
  

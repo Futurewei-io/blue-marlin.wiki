@@ -14,4 +14,7 @@ https://t.co/P5170Ldi0A?amp=1
 https://t.co/P5170Ldi0A?amp=1
 
 12/30/2019 - We plan to submit our application for Apache incubation soon.
+
+1/14/2020 - Released R2.1 to public
+
  

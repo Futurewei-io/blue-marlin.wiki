@@ -4,3 +4,4 @@ Blue Marlin is a critical web infrastructure for advertising based monetization.
 
 [Blue Marlin Events](https://github.com/Futurewei-io/blue-marlin/wiki/Blue-Marlin-Events)
 
+Blue Marlin R2.1 was released on 1/15/2020. Please send your comments via issues link.

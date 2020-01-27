@@ -17,4 +17,7 @@ https://t.co/P5170Ldi0A?amp=1
 
 1/15/2020 - Released R2.1 to public
 
+1/28/2020 - We plan to have a zoom meeting to discuss our new released DL-based prediction model. The link is https://futurewei.zoom.us/j/3254508178
+
+
  

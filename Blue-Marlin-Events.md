@@ -19,5 +19,17 @@ https://t.co/P5170Ldi0A?amp=1
 
 1/28/2020 - We plan to have a zoom meeting to discuss our new released DL-based prediction model. The link is https://futurewei.zoom.us/j/3254508178
 
+3/5/2020 - We plan to have a zoom meeting to discuss our new released DL-based prediction model. The link is https://futurewei.zoom.us/j/3254508178
+
+3/26/2020 - We plan to have a zoom meeting to discuss our new released DL-based prediction model. The link is https://futurewei.zoom.us/j/3254508178
+
+4/9/2020 - We plan to have a zoom meeting to discuss dataset used by DL-based prediction model. The link is https://futurewei.zoom.us/j/3254508178
+
+4/23/2020 - We plan to have a zoom meeting to discuss Optimizer. The link is https://futurewei.zoom.us/j/3254508178
+
+4/30/2020 - We plan to have a zoom meeting to discuss dataset used by DL-based prediction model. The link is https://futurewei.zoom.us/j/3254508178
+
+5/7/2020 - We plan to have a zoom meeting to discuss dataset used by DL-based prediction model. The link is https://futurewei.zoom.us/j/3254508178
+
 
  

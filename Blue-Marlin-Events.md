@@ -29,6 +29,8 @@ https://t.co/P5170Ldi0A?amp=1
 
 4/30/2020 - We plan to have a zoom meeting to discuss dataset used by DL-based prediction model. The link is https://futurewei.zoom.us/j/3254508178
 
+5/4/2020 - Released R2.2 to public (Optimizer)
+
 5/7/2020 - We plan to have a zoom meeting to discuss dataset used by DL-based prediction model. The link is https://futurewei.zoom.us/j/3254508178
 
 

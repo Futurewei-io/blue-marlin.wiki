@@ -1,4 +1,4 @@
-1/28/2020:
+**1/28/2020:**
 * Introduction - overview
   - pipeline
   - model
@@ -8,8 +8,7 @@
   - upload the new data to Koggle 
 * Follow up meeting next week
 
-5/28/2020:
-
+**5/28/2020:**
 **Section I:  What items are discussed.**
 1)	FACTDATA analysis review – Helen ( based on 4 months data )
 2)	Model discuss – Jimmy (design presentation)

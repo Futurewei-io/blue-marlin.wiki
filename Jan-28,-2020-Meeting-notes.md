@@ -9,13 +9,14 @@
 * Follow up meeting next week
 
 5/28/2020:
+
 Section I:  What items are discussed.
 1)	FACTDATA analysis review – Helen ( based on 4 months data )
 2)	Model discuss – Jimmy (design presentation)
 a.	Change from hourly based to daily based.
 b.	Add pre-processing and post-processing.
 c.	Compare Linear Regression vs Deep Learning (this one is not scheduled but discussed more).
-3)	Log data briefing – Bob (Is it good or not, for how long, what extra do we need from HQ?)
+3)	Log data briefing – Bob (Is it good or not, for how long, what extra do we need from dataset?)
 4)	DL-predictor release plan – Reza (within two weeks)
 
 Section II: What are the conclusions.

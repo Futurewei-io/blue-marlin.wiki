@@ -8,7 +8,9 @@
   - upload the new data to Koggle 
 * Follow up meeting next week
 
+
 **5/28/2020:**
+
 **Section I:  What items are discussed.**
 1)	FACTDATA analysis review – Helen ( based on 4 months data )
 2)	Model discuss – Jimmy (design presentation)
@@ -20,8 +22,6 @@ c.	Compare Linear Regression vs Deep Learning (this one is not scheduled but dis
 
 **Section II: What are the conclusions.**
 1)	FACTDATA analysis review – Helen ( based on 4 months data )
-Question: Why those north-eastern cities in China take most of the traffic? <br>
-Conclusion: Might be that based on Bob’s search, the people in north-eastern cities prefer to use Huawei phones which won’t be frozen in the cold weather.
 
 2)	Model discuss – Jimmy (design presentation)
 a.	Change from hourly based to daily based

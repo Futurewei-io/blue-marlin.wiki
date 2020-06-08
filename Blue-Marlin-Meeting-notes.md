@@ -38,3 +38,33 @@ c.	Compare Linear Regression vs Deep Learning (this one is not scheduled but dis
 3)	Action 3: save logs data to hive tables and make some analysis on demand. - Bob
 4)	Action 4: introduce more on dl-predictor and dl model to India team. - Jimmy
 
+**6/4/2020:**
+
+**Section I:  What items are discussed.**
+1)	About Tian ge’s email on the change of region ids. Helen shared the analysis.
+2)	About removing the price model(tag) from the ads(uckeys). Sarit posted a discovery.
+3)	About the status of pre-processing and post-processing. Reza shared the weekly plan.
+4)	About the dl model. Jimmy shared the details in dl model.
+
+
+**Section II: What are the conclusions.**
+1)	FACTDATA is changed after 2/9/2020
+2)	Removing Price Tag will help model with less sparse data
+3)	Plan to release the processing and model next week.
+4)	We will separate training session on DL models.
+
+**Section III:  What are the actions and owners.**
+1) Last Actions:
+a) Action 1: Share the fact data analysis report with HQ and India team. - Owner: Helen & Xun. Done.
+b) Action 2: Pre-process and post-process the data and logic for dl model. - Owner: The US team. On-going.
+c) Action 3: Save logs data to hive tables and make some analysis on demand. - Owner: Bob. Done.
+d) Action 4: Introduce more details of dl-predictor and dl model to India team. - Owner: Jimmy. Done and Continue.
+       
+2) New Actions:
+a) Action 1: Do further data analysis based on the change of region ids.  - Owner: Helen. 
+b) Action 2: Pre-process and post-process the data and logic for dl model. - Owner: The US team.
+c) Action 3: Try to remove price tag CPM, CPC from the uckeys and do analysis. - Owner: The India team.
+d) Action 4: Introduce more details of dl model to India team. - Owner: Jimmy. 
+e) Action 5: About the CPM, CPC, send a requirement to Xun. - Owner: Tian ge.
+
+

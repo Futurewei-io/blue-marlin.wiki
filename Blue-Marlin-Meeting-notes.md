@@ -24,9 +24,9 @@
 1)	FACTDATA analysis review – Helen ( based on 4 months data )
 
 2)	Model discuss – Jimmy (design presentation)
-a.	Change from hourly based to daily based
-b.	Add pre-processing and post-processing
-c.	Compare Linear Regression vs Deep Learning (this one is not scheduled but discussed more).
+  - Change from hourly based to daily based
+  - Add pre-processing and post-processing
+  - Compare Linear Regression vs Deep Learning (this one is not scheduled but discussed more).
 
 3)	Log data briefing – Bob (Is it good or not, for how long, what extra do we need from dataset owner?)
 
@@ -55,16 +55,16 @@ c.	Compare Linear Regression vs Deep Learning (this one is not scheduled but dis
 
 **Section III:  What are the actions and owners.**
 1) Last Actions:
-a) Action 1: Share the fact data analysis report with HQ and India team. - Owner: Helen & Xun. Done.
-b) Action 2: Pre-process and post-process the data and logic for dl model. - Owner: The US team. On-going.
-c) Action 3: Save logs data to hive tables and make some analysis on demand. - Owner: Bob. Done.
-d) Action 4: Introduce more details of dl-predictor and dl model to India team. - Owner: Jimmy. Done and Continue.
+  - Action 1: Share the fact data analysis report with HQ and India team. - Owner: Helen & Xun. Done.
+  - Action 2: Pre-process and post-process the data and logic for dl model. - Owner: The US team. On-going.
+  - Action 3: Save logs data to hive tables and make some analysis on demand. - Owner: Bob. Done.
+  - Action 4: Introduce more details of dl-predictor and dl model to India team. - Owner: Jimmy. Done and Continue.
        
 2) New Actions:
-a) Action 1: Do further data analysis based on the change of region ids.  - Owner: Helen. 
-b) Action 2: Pre-process and post-process the data and logic for dl model. - Owner: The US team.
-c) Action 3: Try to remove price tag CPM, CPC from the uckeys and do analysis. - Owner: The India team.
-d) Action 4: Introduce more details of dl model to India team. - Owner: Jimmy. 
-e) Action 5: About the CPM, CPC, send a requirement to Xun. - Owner: Tian ge.
+  - Action 1: Do further data analysis based on the change of region ids.  - Owner: Helen. 
+  - Action 2: Pre-process and post-process the data and logic for dl model. - Owner: The US team.
+  - Action 3: Try to remove price tag CPM, CPC from the uckeys and do analysis. - Owner: The India team.
+  - Action 4: Introduce more details of dl model to India team. - Owner: Jimmy. 
+  - Action 5: About the CPM, CPC, send a requirement to Xun. - Owner: Tian ge.
 
 

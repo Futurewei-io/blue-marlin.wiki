@@ -92,6 +92,7 @@
 3)	Dl-predictor release plan - end of June
 
 **7/9/2020:**
+
 **Section I:  What items are discussed.**
 1)	DIN model with log data
 2)	IMS for bidding ads or guarantee ads

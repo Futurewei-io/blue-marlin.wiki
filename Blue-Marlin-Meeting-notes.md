@@ -67,4 +67,14 @@
   - Action 4: Introduce more details of dl model to India team. - Owner: Jimmy. 
   - Action 5: About the CPM, CPC, send a requirement to Xun. - Owner: Tian ge.
 
+**6/11/2020:**
+
+**Section I:  What items are discussed.**
+1)	Current status report
+2)	India team analysis discuss (https://github.com/Futurewei-io/blue-marlin/issues/45)
+
+**Section II: Actions and owners**
+1)	Do further data analysis based on the change of region ids - Helen
+2)      Pre-process and post-process the data and logic for dl model. - The US team
+3)	Try to remove price tag CPM, CPC from the uckeys and do analysis. - India team
 

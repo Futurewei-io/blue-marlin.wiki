@@ -78,3 +78,29 @@
 2)	Pre-process and post-process the data and logic for dl model. - The US team
 3)	Try to remove price tag CPM, CPC from the uckeys and do analysis. - India team
 
+**6/18/2020:**
+**Section I:  What items are discussed.**
+1)	Log file clarificattion
+2)	New dl-predictor model release
+3)	Idea on how to handle sparse dataset
+
+**6/25/2020:**
+
+**Section I:  What items are discussed.**
+1)	ASF incubation update
+2)	model testing on large dataset
+3)	Dl-predictor release plan - end of June
+
+**7/9/2020:**
+**Section I:  What items are discussed.**
+1)	DIN model with log data
+2)	IMS for bidding ads or guarantee ads
+3)	model comparison - boost gradient vs. forest tree  
+4)	dl-predictor release next week (7/16/2020)
+  
+
+
+
+
+
+

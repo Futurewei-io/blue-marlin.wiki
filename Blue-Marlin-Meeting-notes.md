@@ -75,6 +75,6 @@
 
 **Section II: Actions and owners**
 1)	Do further data analysis based on the change of region ids - Helen
-2)      Pre-process and post-process the data and logic for dl model. - The US team
+2)	Pre-process and post-process the data and logic for dl model. - The US team
 3)	Try to remove price tag CPM, CPC from the uckeys and do analysis. - India team
 

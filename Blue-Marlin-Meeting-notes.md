@@ -99,6 +99,26 @@
 3)	model comparison - boost gradient vs. forest tree  
 4)	dl-predictor release next week (7/16/2020)
   
+**7/16/2020:**
+
+**Section I:  What items are discussed.**
+1)	dl-predictor is released 
+
+**7/30/2020:**
+
+**Section I:  What items are discussed.**
+1)	Verification of dl-predictor is done, the result is very positive, it is much better than LR and boost gradient.
+2)	Discussed more on pre/post processing
+
+**8/6/2020:**
+
+**Section I:  What items are discussed.**
+1)	Discussed the importance of stable slot-id.
+2)	Discuss the way to config the setting based on statistic analysis.
+
+  
+
+  
 
 
 

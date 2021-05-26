@@ -137,6 +137,11 @@
 **Section I:  What items are discussed.**
 1)	Discussed dl-predictor's performance based on new slot-id data.
 
+**1/12/2021:**
+
+**Section I:  What items are discussed.**
+1)	Discussed Look-ALike model design based on DIN model
+
 
 **5/11/2021:**
 

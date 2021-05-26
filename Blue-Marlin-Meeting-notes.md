@@ -138,7 +138,19 @@
 1)	Discussed dl-predictor's performance based on new slot-id data.
 
 
-**5/25/2020:**
+**5/11/2021:**
+
+**Section I:  What items are discussed.**
+1)	Discussed the error rate issue reported by 3rd party.
+2)	Reviewed the data pipeline code 
+
+**5/18/2021:**
+
+**Section I:  What items are discussed.**
+1)	discussed the error rate issue reported by 3rd party.
+
+
+**5/25/2021:**
 
 **Section I:  What items are discussed.**
 1)	Discussed dl-predictor's performance based on new pipeline configuration.

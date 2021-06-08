@@ -168,6 +168,19 @@
   - Group Non-dense UCdocs based AuUnit IDs.
   - Setup threshold on traffic (mean of traffic x 10%) 
 
+**6/8/2021:**
+
+**Section I:  What items are discussed.**
+1) Discussed the options to tune the performance and showed the US performance data
+  - Group Non-dense UCdocs based AuUnit IDs.
+  - Setup threshold on traffic (mean of traffic x 10%) 
+1) Asked HW to provide the dataset for US team
+  - LookALike model dataset.
+  - Dl-predictor model dataset
+
+ 
+
+
 
 
   

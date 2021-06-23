@@ -187,6 +187,15 @@
   - LookALike model dataset.
   - Dl-predictor model dataset
 
+**6/22/2021:**
+
+**Section I:  What items are discussed.**
+1) Release plan for US team : DL-predictor (within 1 week) 
+2) Multi-GPU support document review 
+3) Asked HW to provide the dataset for US team
+  - LookALike model dataset.
+  - Dl-predictor model dataset
+
  
 
 

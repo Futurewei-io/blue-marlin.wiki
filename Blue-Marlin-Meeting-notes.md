@@ -196,6 +196,12 @@
   - LookALike model dataset.
   - Dl-predictor model dataset
 
+**8/1/2021:**
+
+**Section I:  What items are discussed.**
+1) Discussed the new model configuration, instead of T+V+P+F, the dataset will be T+V+F only.
+2) US team will validate the new model and 3rd party team plans to do it as well.
+
  
 
 

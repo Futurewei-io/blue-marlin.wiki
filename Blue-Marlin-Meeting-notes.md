@@ -202,6 +202,13 @@
 1) Discussed the new model configuration, instead of T+V+P+F, the dataset will be T+V+F only.
 2) US team will validate the new model and 3rd party team plans to do it as well.
 
+**8/2/2021 - 8/24/21:**
+
+**Section I:  What items are discussed.**
+Daily standup:
+1) Discussed the issue in DL-predictor production environment.
+2) Need large dataset for US team to train the model.
+
  
 
 

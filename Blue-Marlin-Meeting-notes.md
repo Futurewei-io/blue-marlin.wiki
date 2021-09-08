@@ -202,15 +202,21 @@
 1) Discussed the new model configuration, instead of T+V+P+F, the dataset will be T+V+F only.
 2) US team will validate the new model and 3rd party team plans to do it as well.
 
-**8/2/2021 - 8/24/21:**
+**8/2/2021 - 8/27/21:**
 
 **Section I:  What items are discussed.**
 Daily standup:
 1) Discussed the issue in DL-predictor production environment.
 2) Need large dataset for US team to train the model.
 
- 
+**9/1/2021 - 9/31/21: on every Monday, Wed. and Friday**
 
+**Section I:  What items are discussed.**
+Bi-Daily standup:
+1) Discussed the issue in DL-predictor production environment.
+2) Reviewed the design of Booking algorithm in DL-predictor.
+3) Discussed the performance issue of LookALike model.
+ 
 
 
 

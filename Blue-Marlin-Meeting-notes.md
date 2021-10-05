@@ -216,6 +216,12 @@ Bi-Daily standup:
 1) Discussed the issue in DL-predictor production environment.
 2) Reviewed the design of Booking algorithm in DL-predictor.
 3) Discussed the performance issue of LookALike model.
+
+**10/04/2021:**
+
+**Section I:  What items are discussed.**
+1) DLPredictor model merges with only IPL mapping.
+2) 3rd party needs to create a similar environment to train the model.
  
 
 

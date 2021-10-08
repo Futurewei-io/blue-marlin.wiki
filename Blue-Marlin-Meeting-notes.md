@@ -222,6 +222,14 @@ Bi-Daily standup:
 **Section I:  What items are discussed.**
 1) DLPredictor model merges with only IPL mapping.
 2) 3rd party needs to create a similar environment to train the model.
+
+
+**10/08/2021:**
+
+**Section I:  What items are discussed.**
+1) DLPredictor model trainer error for both difference mapping scenarios.
+2) 3rd party needs to create a similar environment to train the model.
+3) We discussed lookalike model results.
  
 
 

@@ -232,6 +232,12 @@ Bi-Daily standup:
 3) We discussed lookalike model results.
  
 
+**10/20/2021:**
+
+**Section I:  What items are discussed.**
+1) DLPredictor model trainer input data. 
+2) Lookalike application 3rd party experiments with GPU. It is asked to commit the experimental code.
+
 
 
   

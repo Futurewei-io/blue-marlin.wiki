@@ -239,6 +239,13 @@ Bi-Daily standup:
 2) Lookalike application 3rd party experiments with GPU. It is asked to commit the experimental code.
 
 
+**10/22/2021:**
+
+**Section I:  What items are discussed.**
+1) DLPredictor model trainer results using complete mapping with no reverse traffic distribution.
+2) Lookalike application 3rd party presentation on experiments with GPU.
+
+
 
   
 

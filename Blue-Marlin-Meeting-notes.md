@@ -246,6 +246,14 @@ Bi-Daily standup:
 2) Lookalike application 3rd party presentation on experiments with GPU.
 
 
+**10/29/2021:**
+
+**Section I:  What items are discussed.**
+1) DLPredictor model trainer results shared with both mappings of IPL and residency.
+2) DLPredictor input data inspection.
+3) DLPredictor experiments with smaller input (uckey) dimensions.
+
+
 
   
 

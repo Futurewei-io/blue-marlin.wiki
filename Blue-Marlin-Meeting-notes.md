@@ -254,8 +254,24 @@ Bi-Daily standup:
 3) DLPredictor experiments with smaller input (uckey) dimensions.
 
 
+**11/12/2021:**
 
-  
+**Section I:  What items are discussed.**
+1) DLPredictor input data verification, size, and format.
+
+
+**11/16/2021:**
+
+**Section I:  What items are discussed.**
+1) DLPredictor pipeline execution results are verified.
+2) Lookalike model faiss implementation is discussed.
+
+
+
+**11/18/2021:**
+
+**Section I:  What items are discussed.**
+1) DLPredictor pipeline execution checkpoints are inspected and it seems they are not correct. There is not enough traffic in train-ready and the cluster ratio is wrong.
 
   
 

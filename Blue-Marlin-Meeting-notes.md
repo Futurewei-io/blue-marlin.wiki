@@ -274,7 +274,16 @@ Bi-Daily standup:
 1) DLPredictor pipeline execution checkpoints are inspected and it seems they are not correct. There is not enough traffic in train-ready and the cluster ratio is wrong.
 
   
+**11/23/2021:**
 
+**Section I:  What items are discussed.**
+1) DLPredictor results for a dataset are shared and explained.
+
+
+**11/30/2021:**
+
+**Section I:  What items are discussed.**
+1) The accuracy of DLPredictor results for a dataset is discussed.
 
 
 

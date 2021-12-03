@@ -286,6 +286,9 @@ Bi-Daily standup:
 1) The accuracy of DLPredictor results for a dataset is discussed.
 
 
+**12/02/2021:**
 
+**Section I:  What items are discussed.**
+1) The accuracy of DLPredictor results for a dataset is discussed. Seems the predictor errors are higher than expected. We need to know why.
 
 

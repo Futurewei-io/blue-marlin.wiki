@@ -296,3 +296,9 @@ Bi-Daily standup:
 
 **Section I:  What items are discussed.**
 1) The accuracy of DLPredictor results for a dataset is discussed. We are going to focus on one (uckey,price-cat,day) to see why there is a difference between 2 trained models with one dataset.
+
+
+**12/09/2021:**
+
+**Section I:  What items are discussed.**
+1) The accuracy of DLPredictor results for a dataset is discussed. It seems that the input data to train the model was not sufficient.

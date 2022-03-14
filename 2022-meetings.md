@@ -16,22 +16,23 @@ TBR
 -	Tiwei: AID based forms. **@Xun Hu** to forward the schema to Reza. **@Reza Adibnia **to review it and make sure there’s no problem. Reza will do the deign based on it.
 -	**@Zhentiwei** to provide Reza data(4M users, 90 days) ASAP. Reza will test it once the data provided. 
 
+
 **3/14/2022**
 
-Checkpoint for checking their result:
+Checkpoints for checking the result:
 1. Comparison between code in the production and the code on github -> any code changes
 2. Check the configuration: -> configuration difference
-   a. Configuration.yml
-   b. hparam.py
+   * Configuration.yml
+   * hparam.py
 3. What code do they use for prediction? Is it the same as what we have on Github? -> prediction method difference
 4. What is the evaluation method to calculate the accuracy of the prediction? Does the error calculation include or exclude zero-traffic days? -> error computation difference
 5. Is it possible to have the feeder files? -> potential root of the issue
 6. Share with us the timeseries of some uckey with high error rate (mainly dense)
 7. Some stats that we need:
-   a. Number of (dense, sparse)
-   b. Share with us slot-id level time series so we can check if there is a big difference in training and testing periods
-   c. what is the average traffic during train period and prediction period, how large is the difference?
-   d. Mean/median traffic as well as average time series
+   * Number of (dense, sparse)
+   * Share with us slot-id level time series so we can check if there is a big difference in training and testing periods
+   * what is the average traffic during train period and prediction period, how large is the difference?
+   * Mean/median traffic as well as average time series
       1. Raw data
       2. Bad uckey removed data
       3. Dense uckeys, sparse uckeys and virtual uckeys after bad uckey removal

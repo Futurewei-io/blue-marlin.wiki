@@ -43,13 +43,15 @@ Checkpoints for checking the result:
 
 Lookalike
 
-@Jimmy to submit TF2 code ASAP.
-@Faezeh to prepare trainer 2 report. 
+* @Jimmy to submit TF2 code ASAP.
+* @Faezeh to prepare trainer 2 report. 
+* @Tiwei\Xun to chat offline for decision. 
 
 DL Predictor
 
-@Zhentiwei get log data (80 days) by 3/31.
-@Jimmy to help India team resolve problem in production environment.
+* @Zhentiwei get log data (80 days) by 3/31.
+* @Jimmy to help India team resolve problem in production environment.
+
 TBR
 
-@Zhentiwei get data from HQ by 4/15.
+* @Zhentiwei get data from HQ by 4/15.

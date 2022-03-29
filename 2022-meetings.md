@@ -38,3 +38,18 @@ Checkpoints for checking the result:
       3. Dense uckeys, sparse uckeys and virtual uckeys after bad uckey removal
       4. Dense uckeys, sparse uckeys and virtual uckeys after denoising
    e. How they split the data (train_skip_first, train_window, predict_window, etc) and other configurable parameters
+
+3/24/2022
+
+Lookalike
+
+@Jimmy to submit TF2 code ASAP.
+@Faezeh to prepare trainer 2 report. 
+
+DL Predictor
+
+@Zhentiwei get log data (80 days) by 3/31.
+@Jimmy to help India team resolve problem in production environment.
+TBR
+
+@Zhentiwei get data from HQ by 4/15.

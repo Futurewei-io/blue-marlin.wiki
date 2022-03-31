@@ -60,10 +60,10 @@ TBR
 
 Lookalike
 
-* **@Tiwei** HQ to provide interface doc by Apr 8. 
-* Working on two open issues
-  1. **@Jimmy** to add tfrecords interface for trainer2.
-  1. **@India team** is working on 'Deployment slow' issue. 1M data -> 50min.
+* **@Tiwei** HQ to provide interface doc by Apr 8. Once receive it, do analysis to see if modify is required.
+* Working on two open issues:
+  * **@Jimmy** to add tfrecords interface for trainer2. Due is Apr 8.
+  * **@India team** is working on 'Deployment slow' issue. 1M data -> 50min.
 
 DL Predictor
 

@@ -54,13 +54,13 @@ DL Predictor
 
 TBR
 
-* **@Tiwei** to get data from HQ by 4/15.
+* **@Tiwei** to get data by 4/15.
 
 **3/31/2022**
 
 Lookalike
 
-* **@Tiwei** HQ to provide interface doc by Apr 8. Once receive it, do analysis to see if modify is required.
+* **@Tiwei** sponsor to provide interface doc by Apr 8. Once receive it, do analysis to see if modify is required.
 * Working on two open issues:
   * **@Jimmy** to add tfrecords interface for trainer2. Due is Apr 8.
   * **@3rd party team** is working on 'Deployment slow' issue. 1M data -> 50min.
@@ -72,4 +72,4 @@ DL Predictor
 
 TBR
 
-* **@Tiwei** to get data from HQ by 4/15.
+* **@Tiwei** to get data by 4/15.

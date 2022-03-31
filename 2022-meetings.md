@@ -55,3 +55,21 @@ DL Predictor
 TBR
 
 * **@Tiwei** to get data from HQ by 4/15.
+
+**3/31/2022**
+
+Lookalike
+
+* **@Tiwei** HQ to provide interface doc by Apr 8. 
+* Working on two open issues
+  1. **@Jimmy** to add tfrecords interface for trainer2.
+  2. India team is working on 'Deployment slow' issue. 1M data -> 50min.
+
+DL Predictor
+
+* **@Tiwei** need 4 more days for splitting data.
+* **@Jimmy** continue to help India team resolve problem in production environment.
+
+TBR
+
+* **@Tiwei** to get data from HQ by 4/15.

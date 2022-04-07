@@ -77,15 +77,12 @@ TBR
 **4/7/2022**
 
 Lookalike
-
-* It will take 3-4 weeks for modification for integration with new platform.
+* It will take 3-4 weeks to modify for integration with new platform.
 * Testing TF2 with Horovod and see the result in next meeting.
 
 DL Predictor
-
-* **@Tiwei** need 1 more week to transfer data.
-* **@Reze** to add data detection, alert, correction in outlier.
+* **@Tiwei** need 1 more week to receive data.
+* **@Reze** to add data detection, alert, correction in outlier. Due is TBD.
 
 TBR
-
 * Will check in next meeting if data can be ready by 4/15.

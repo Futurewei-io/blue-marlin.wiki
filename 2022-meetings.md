@@ -89,3 +89,8 @@ TBR
 
 Open Community
 * **@Reze** to create release branch under FW.
+
+**6/1/2022**
+Lookalike: Tiwei to share TF2/Horovod conclusion doc
+DLPredictor: Try to complete the training and testing part by June 18th
+Optimizer: Jimmy to provide the fields. Require to add the timestamp.

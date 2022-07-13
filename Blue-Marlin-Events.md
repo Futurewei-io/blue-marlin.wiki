@@ -74,3 +74,7 @@ https://t.co/P5170Ldi0A?amp=1
 6/22/2022 at 7:30am PST - We plan to have a zoom meeting to discuss Bluemarlin project. The link is https://futurewei.zoom.us/j/4964325007
 
 6/29/2022 at 7:30am PST - We plan to have a zoom meeting to discuss Bluemarlin project. The link is https://futurewei.zoom.us/j/4964325007
+
+7/6/2022 at 7:30am PST - We plan to have a zoom meeting to discuss Bluemarlin project. The link is https://futurewei.zoom.us/j/4964325007
+
+7/13/2022 at 7:30am PST - We plan to have a zoom meeting to discuss Bluemarlin project. The link is https://futurewei.zoom.us/j/4964325007
